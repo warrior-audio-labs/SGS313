@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="480" viewBox="0 0 540 480">
+<rect width="540" height="480" fill="#1f1f1f"/>
+<rect x="5" y="5" width="530" height="470" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="270" y="16" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">SGS 313</text>
+<text x="270" y="29" fill="#b0b0b0" font-family="Arial, sans-serif" font-size="9" font-weight="normal" text-anchor="middle">Combined Voice</text>
+<text x="8" y="32" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Complex</text>
+<text x="8" y="88" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Mod</text>
+<text x="8" y="172" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Pulser / Shared Trig</text>
+<text x="8" y="200" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Envelope</text>
+<text x="8" y="256" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Sequencer</text>
+<text x="8" y="284" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Random</text>
+<text x="8" y="312" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Gate 1</text>
+<text x="8" y="340" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Gate 2</text>
+<text x="8" y="368" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Balanced Modulator</text>
+<text x="8" y="396" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Follower</text>
+<text x="8" y="424" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Spring / Master</text>
+</svg>

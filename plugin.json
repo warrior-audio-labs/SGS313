@@ -1,0 +1,26 @@
+{
+  "slug": "SGS313",
+  "name": "SGS 313",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS313",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS313",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS313",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS313",
+      "name": "SGS 313",
+      "description": "Combined Voice \u2014 complete Music Easel sound source with oscillators, pulser, envelope, sequencer, random, gates and spring reverb, in the Buchla 208c manner, accessible for RackAccess.",
+      "tags": [
+        "Oscillator",
+        "Utility"
+      ]
+    }
+  ]
+}
